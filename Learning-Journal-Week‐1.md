@@ -4,7 +4,7 @@ Student Name: Yatish Chutani
 
 Course: SOEN 6841
 
-Journal URL: [Insert Publicly-accessible Cloud Service URL]
+Journal URL: (https://github.com/YatishChutani/SOEN6841-SPM/wiki)
 
 Week 1: Jan 18 – Jan 24
 
